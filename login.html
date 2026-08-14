@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | মারকাজউদ্দিন, গাইবান্ধা</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="background-pattern"></div>
+
+    <main class="login-wrapper">
+
+        <div class="login-card">
+
+            <!-- Logo -->
+            <div class="brand">
+
+                <div class="brand-logo">
+                    م
+                </div>
+
+                <h1>মারকাজউদ্দিন</h1>
+
+                <p>গাইবান্ধা</p>
+
+            </div>
+
+
+            <!-- Arabic -->
+            <div class="arabic">
+                وَقُلْ رَبِّ زِدْنِي عِلْمًا
+            </div>
+
+            <p class="arabic-meaning">
+                “হে আমার রব! আমার জ্ঞান বৃদ্ধি করুন।”
+            </p>
+
+
+            <!-- Login Information -->
+
+            <div class="login-info">
+
+                <h2>স্বাগতম</h2>
+
+                <p>
+                    ওয়েবসাইটে প্রবেশ করতে
+                    Google Account ব্যবহার করুন।
+                </p>
+
+            </div>
+
+<button id="googleLoginBtn" class="google-btn">
+    <span class="google-icon">G</span>
+    <span>Continue with Google</span>
+</button>
+
+<div id="loading" class="loading">
+    <div class="spinner"></div>
+    <span>Login হচ্ছে...</span>
+</div>
+
+<div id="errorMessage" class="error-message"></div>
+            <!-- Google Login -->
+
+            <button id="googleLoginBtn" class="google-btn">
+
+                <span class="google-icon">G</span>
+
+                <span>
+                    Continue with Google
+                </span>
+
+            </button>
+
+
+            <!-- Loading -->
+
+            <div id="loading" class="loading">
+
+                <div class="spinner"></div>
+
+                <span>Login হচ্ছে...</span>
+
+            </div>
+
+
+            <!-- Error -->
+
+            <div id="errorMessage" class="error-message"></div>
+
+
+            <div class="security-note">
+
+                🔒 আপনার Google Account নিরাপদভাবে
+                Firebase Authentication-এর মাধ্যমে যাচাই করা হবে।
+
+            </div>
+
+
+            <a href="index.html" class="back-home">
+                ← ওয়েবসাইটে ফিরে যান
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        © 2026 মারকাজউদ্দিন, গাইবান্ধা
+
+    </footer>
+
+
+    <script type="module" src="login.js"></script>
+
+</body>
+</html>
