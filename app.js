@@ -46,7 +46,7 @@ const provider = new GoogleAuthProvider();
 
 // এখানে তোমার নির্দিষ্ট Admin Gmail বসাও
 
-const ADMIN_EMAIL = "markazuddeengb@gmail.com";
+const ADMIN_EMAIL = "bornosarker54@gmail.com";
 
 
 // ==========================================
